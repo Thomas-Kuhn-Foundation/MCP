@@ -11,9 +11,9 @@
 
 [![ChatGPT · Setup](https://img.shields.io/badge/ChatGPT-Setup-176B69?style=flat-square)](docs/chatgpt.md)
 [![Claude · Setup](https://img.shields.io/badge/Claude-Setup-AB6241?style=flat-square)](docs/claude.md)
-[![Local HTTP examples · 10/10 passed](https://img.shields.io/badge/Local_HTTP_examples-10%2F10_passed-237A57?style=flat-square)](#verification-record)
-[![Datasets · CSV + JSON](https://img.shields.io/badge/Datasets-CSV_%2B_JSON-526D82?style=flat-square)](#public-data)
-[![Graph · JSON-LD + RDF](https://img.shields.io/badge/Graph-JSON--LD_%2B_RDF-526D82?style=flat-square)](#public-data)
+[![Local HTTP examples · 10/10 passed](https://img.shields.io/badge/Local_HTTP_examples-10%2F10_passed-237A57?style=flat-square)](#09--verification-record)
+[![Datasets · CSV + JSON](https://img.shields.io/badge/Datasets-CSV_%2B_JSON-526D82?style=flat-square)](#07--public-data)
+[![Graph · JSON-LD + RDF](https://img.shields.io/badge/Graph-JSON--LD_%2B_RDF-526D82?style=flat-square)](#07--public-data)
 
 [Foundation](https://thomaskuhnfoundation.org/) &nbsp;·&nbsp; [Reference Centre](https://thomaskuhnfoundation.org/reference) &nbsp;·&nbsp; [Connect ChatGPT](docs/chatgpt.md) &nbsp;·&nbsp; [Connect Claude](docs/claude.md) &nbsp;·&nbsp; [Research examples](examples/research-workflows.md)
 
@@ -85,7 +85,7 @@ The MCP is a read-only scholarly reference interface, not a full-text library, a
 No local server installation, Foundation account or Foundation API key is needed. Client-side account eligibility and workspace permissions still apply. Follow the linked official-client instructions in each guide if the interface differs.
 
 > [!NOTE]
-> Connection from ChatGPT and Claude is the intended workflow. End-to-end commercial-client connections and live endpoint availability have not been independently verified for this documentation release. Specialized ChatGPT Deep Research/company knowledge compatibility is not certified. A browser GET to the MCP endpoint may correctly return HTTP 405; use the [human-readable guide](https://thomaskuhnfoundation.org/mcp-guide) instead.
+> Connection from ChatGPT and Claude is the intended workflow. End-to-end commercial-client connections and live endpoint availability have not been independently verified for this documentation release. Specialised ChatGPT Deep Research/company knowledge compatibility is not certified. A browser GET to the MCP endpoint may correctly return HTTP 405; use the [human-readable guide](https://thomaskuhnfoundation.org/mcp-guide) instead.
 
 ### Your first research prompt
 
